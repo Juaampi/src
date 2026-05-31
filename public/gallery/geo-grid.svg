@@ -1,0 +1,21 @@
+<svg width="800" height="900" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="900" fill="#06111D"/>
+  <rect x="90" y="90" width="620" height="720" rx="34" fill="#081A2E"/>
+  <path d="M140 180H660" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M140 280H660" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M140 380H660" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M140 480H660" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M140 580H660" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M140 680H660" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M200 140V760" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M300 140V760" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M400 140V760" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M500 140V760" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M600 140V760" stroke="#2F7EB5" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="400" cy="450" r="162" stroke="#4FD18F" stroke-width="4"/>
+  <circle cx="400" cy="450" r="92" stroke="#2F7EB5" stroke-width="4" stroke-dasharray="10 10"/>
+  <path d="M400 308L440 450L400 592L360 450L400 308Z" fill="#4FD18F" fill-opacity="0.78"/>
+  <path d="M320 450H480" stroke="#2F7EB5" stroke-width="4"/>
+  <path d="M400 370V530" stroke="#2F7EB5" stroke-width="4"/>
+  <circle cx="400" cy="450" r="18" fill="#0F4C81"/>
+</svg>
