@@ -1,7 +1,7 @@
 export const whatsappNumber = '543875100885'
 
 export const whatsappHref = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-  'Hola SRC Survey Pro, me gustaria solicitar un presupuesto para un servicio de topografia.'
+  'Hola SRC Survey Pro, me gustaría solicitar un presupuesto para un servicio de topografía.'
 )}`
 
 export const navLinks = [
@@ -14,72 +14,72 @@ export const navLinks = [
 
 export const services = [
   {
-    title: 'Relevamientos Topograficos',
+    title: 'Relevamientos Topográficos',
     description:
-      'Captura precisa del terreno para proyectos de obra, urbanizacion y desarrollo inmobiliario.',
-    metric: 'Alta precision',
+      'Captura precisa del terreno para proyectos de obra, urbanización y desarrollo inmobiliario.',
+    metric: 'Alta precisión',
     icon: 'Crosshair',
   },
   {
     title: 'Mediciones de Terreno',
     description:
-      'Mediciones confiables para compraventa, verificacion de limites y toma de decisiones tecnicas.',
+      'Mediciones confiables para compraventa, verificación de límites y toma de decisiones técnicas.',
     metric: 'Control total',
     icon: 'Ruler',
   },
   {
     title: 'Nivelaciones',
     description:
-      'Determinacion de cotas y desniveles para infraestructura, pavimentos y movimientos de suelo.',
+      'Determinación de cotas y desniveles para infraestructura, pavimentos y movimientos de suelo.',
     metric: 'Cotas exactas',
     icon: 'Mountain',
   },
   {
     title: 'Loteos y Subdivisiones',
     description:
-      'Planificacion y materializacion de trazados para loteos, barrios abiertos y subdivisiones.',
-    metric: 'Trazado tecnico',
+      'Planificación y materialización de trazados para loteos, barrios abiertos y subdivisiones.',
+    metric: 'Trazado técnico',
     icon: 'Map',
   },
   {
-    title: 'Topografia para Obras',
+    title: 'Topografía para Obras',
     description:
-      'Apoyo integral en etapas de replanteo, seguimiento y controles geometricos de obra.',
+      'Apoyo integral en etapas de replanteo, seguimiento y controles geométricos de obra.',
     metric: 'Soporte en campo',
     icon: 'Building2',
   },
   {
-    title: 'Georreferenciacion',
+    title: 'Georreferenciación',
     description:
-      'Vinculacion espacial de datos y puntos de control para proyectos con respaldo tecnico.',
-    metric: 'Ubicacion precisa',
+      'Vinculación espacial de datos y puntos de control para proyectos con respaldo técnico.',
+    metric: 'Ubicación precisa',
     icon: 'Satellite',
   },
   {
-    title: 'Planos Tecnicos',
+    title: 'Planos Técnicos',
     description:
-      'Documentacion clara y profesional para presentar, coordinar y ejecutar trabajos.',
+      'Documentación clara y profesional para presentar, coordinar y ejecutar trabajos.',
     metric: 'Entrega ordenada',
     icon: 'FileSpreadsheet',
   },
   {
-    title: 'Calculos de Superficie',
+    title: 'Cálculos de Superficie',
     description:
-      'Determinacion de superficies con criterio tecnico para mensuras, loteos y gestion de obra.',
-    metric: 'Datos utiles',
+      'Determinación de superficies con criterio técnico para mensuras, loteos y gestión de obra.',
+    metric: 'Datos útiles',
     icon: 'Calculator',
   },
 ]
 
 export const benefits = [
   {
-    title: 'Precision profesional',
-    description: 'Procesos orientados a reducir errores y dar respaldo tecnico a cada decision.',
+    title: 'Precisión profesional',
+    description: 'Procesos orientados a reducir errores y dar respaldo técnico a cada decisión.',
     icon: 'BadgeCheck',
   },
   {
-    title: 'Tecnologia actualizada',
-    description: 'Equipamiento, geolocalizacion y metodologias alineadas con las exigencias del proyecto.',
+    title: 'Tecnología actualizada',
+    description: 'Equipamiento, geolocalización y metodologías alineadas con las exigencias del proyecto.',
     icon: 'Cpu',
   },
   {
@@ -88,18 +88,18 @@ export const benefits = [
     icon: 'Radar',
   },
   {
-    title: 'Atencion personalizada',
-    description: 'Acompanamiento cercano desde la consulta inicial hasta la entrega final.',
+    title: 'Atención personalizada',
+    description: 'Acompañamiento cercano desde la consulta inicial hasta la entrega final.',
     icon: 'MessagesSquare',
   },
   {
     title: 'Rapidez y compromiso',
-    description: 'Planificacion agil para responder en tiempos utiles sin perder calidad tecnica.',
+    description: 'Planificación ágil para responder en tiempos útiles sin perder calidad técnica.',
     icon: 'TimerReset',
   },
   {
     title: 'Experiencia en campo',
-    description: 'Vision practica para resolver desafios reales en obras civiles y terrenos complejos.',
+    description: 'Visión práctica para resolver desafíos reales en obras civiles y terrenos complejos.',
     icon: 'Compass',
   },
 ]
@@ -107,30 +107,30 @@ export const benefits = [
 export const stats = [
   { value: '+120', label: 'proyectos analizados' },
   { value: '24/7', label: 'respuesta comercial' },
-  { value: '360°', label: 'vision integral de obra' },
+  { value: '360°', label: 'visión integral de obra' },
 ]
 
 export const galleryItems = [
   {
     title: 'Levantamientos con dron',
-    subtitle: 'Cobertura agil para grandes superficies',
+    subtitle: 'Cobertura ágil para grandes superficies',
     image: '/gallery/drone-survey.svg',
     className: 'md:col-span-2 md:row-span-2',
   },
   {
     title: 'Control de obra',
-    subtitle: 'Seguimiento geometrico en ejecucion',
+    subtitle: 'Seguimiento geométrico en ejecución',
     image: '/gallery/site-layout.svg',
     className: 'md:col-span-1',
   },
   {
     title: 'Modelado del terreno',
-    subtitle: 'Lectura topografica con enfoque tecnico',
+    subtitle: 'Lectura topográfica con enfoque técnico',
     image: '/gallery/terrain-model.svg',
     className: 'md:col-span-1',
   },
   {
-    title: 'Georreferenciacion',
+    title: 'Georreferenciación',
     subtitle: 'Puntos de control y coordenadas',
     image: '/gallery/geo-grid.svg',
     className: 'md:col-span-1',
@@ -143,7 +143,7 @@ export const galleryItems = [
   },
   {
     title: 'Infraestructura y loteos',
-    subtitle: 'Base tecnica para urbanizacion y obra civil',
+    subtitle: 'Base técnica para urbanización y obra civil',
     image: '/gallery/infrastructure.svg',
     className: 'md:col-span-2',
   },
@@ -153,28 +153,28 @@ export const processSteps = [
   {
     step: '01',
     title: 'Contacto inicial',
-    description: 'Recibimos la consulta, entendemos el objetivo y definimos el alcance tecnico.',
+    description: 'Recibimos la consulta, entendemos el objetivo y definimos el alcance técnico.',
   },
   {
     step: '02',
-    title: 'Evaluacion del proyecto',
-    description: 'Analizamos condicion del terreno, tiempos, documentacion y requerimientos de obra.',
+    title: 'Evaluación del proyecto',
+    description: 'Analizamos condición del terreno, tiempos, documentación y requerimientos de obra.',
   },
   {
     step: '03',
     title: 'Trabajo de campo',
-    description: 'Ejecutamos mediciones, relevamientos y controles con metodologia ordenada y precisa.',
+    description: 'Ejecutamos mediciones, relevamientos y controles con metodología ordenada y precisa.',
   },
   {
     step: '04',
-    title: 'Entrega tecnica',
+    title: 'Entrega técnica',
     description: 'Presentamos resultados, planos y datos listos para avanzar con el proyecto.',
   },
 ]
 
 export const quickLinks = [
   { label: 'Servicios', href: '#servicios' },
-  { label: 'Por que elegirnos', href: '#nosotros' },
+  { label: 'Por qué elegirnos', href: '#nosotros' },
   { label: 'Trabajos', href: '#trabajos' },
   { label: 'Contacto', href: '#contacto' },
 ]

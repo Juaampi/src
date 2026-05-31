@@ -30,8 +30,8 @@ export function Services() {
     <section id="servicios" className="section-shell">
       <SectionHeading
         eyebrow="Servicios"
-        title="Cobertura tecnica para relevamientos, obras y gestion territorial"
-        description="Una propuesta pensada para clientes que necesitan precision, lectura profesional del terreno y entregables utiles para avanzar."
+        title="Cobertura técnica para relevamientos, obras y gestión territorial"
+        description="Una propuesta pensada para clientes que necesitan precisión, lectura profesional del terreno y entregables útiles para avanzar."
       />
 
       <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">

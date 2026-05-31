@@ -7,8 +7,8 @@ export function Process() {
     <section className="section-shell">
       <SectionHeading
         eyebrow="Proceso"
-        title="Una metodologia clara para avanzar con orden y seguridad"
-        description="Desde la primera consulta hasta la entrega tecnica, la experiencia esta pensada para dar visibilidad, control y confianza."
+        title="Una metodología clara para avanzar con orden y seguridad"
+        description="Desde la primera consulta hasta la entrega técnica, la experiencia está pensada para dar visibilidad, control y confianza."
       />
 
       <div className="relative mt-12">

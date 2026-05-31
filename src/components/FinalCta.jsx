@@ -17,10 +17,10 @@ export function FinalCta() {
           <div className="max-w-3xl">
             <p className="text-sm uppercase tracking-[0.35em] text-brand-green">Contacto directo</p>
             <h2 className="mt-4 text-balance font-display text-4xl font-semibold text-white md:text-5xl">
-              Necesitas un servicio topografico profesional?
+              ¿Necesitás un servicio topográfico profesional?
             </h2>
             <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-100/85">
-              Contactanos y recibi asesoramiento personalizado para tu proyecto, obra o relevamiento.
+              Contáctanos y recibí asesoramiento personalizado para tu proyecto, obra o relevamiento.
             </p>
           </div>
 

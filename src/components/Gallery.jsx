@@ -8,8 +8,8 @@ export function Gallery() {
     <section id="trabajos" className="section-shell">
       <SectionHeading
         eyebrow="Trabajos"
-        title="Una galeria pensada para comunicar campo, tecnologia y ejecucion"
-        description="Se integraron visuales tecnicas estilo editorial para reforzar la propuesta comercial mientras llegan fotos reales del cliente."
+        title="Una galería pensada para comunicar campo, tecnología y ejecución"
+        description="Se integraron visuales técnicas estilo editorial para reforzar la propuesta comercial mientras llegan fotos reales del cliente."
         align="center"
       />
 

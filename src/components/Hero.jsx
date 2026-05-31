@@ -35,15 +35,15 @@ export function Hero() {
           <motion.div {...fadeUp}>
             <div className="inline-flex items-center gap-3 rounded-full border border-brand-green/[0.25] bg-brand-green/[0.10] px-4 py-2 text-sm font-medium text-brand-green">
               <ScanSearch size={16} />
-              Precision, tecnologia y respaldo tecnico
+              Precisión, tecnología y respaldo técnico
             </div>
 
             <h1 className="mt-6 max-w-4xl text-balance font-display text-5xl font-semibold leading-[0.92] text-white sm:text-6xl xl:text-7xl">
-              Servicios Profesionales de Topografia
+              Servicios Profesionales de Topografía
             </h1>
 
             <p className="mt-6 max-w-2xl text-pretty text-lg leading-8 text-slate-300 md:text-xl">
-              Precision, tecnologia y experiencia aplicada a relevamientos, mediciones y proyectos de obra con enfoque profesional.
+              Precisión, tecnología y experiencia aplicada a relevamientos, mediciones y proyectos de obra con enfoque profesional.
             </p>
 
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
@@ -104,14 +104,14 @@ export function Hero() {
 
                 <div className="rounded-[1.6rem] border border-white/10 bg-[#081627] p-5">
                   <div className="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.25em] text-slate-400">
-                    <span>Topografia</span>
+                    <span>Topografía</span>
                     <span className="h-1 w-1 rounded-full bg-brand-green" />
-                    <span>Georreferenciacion</span>
+                    <span>Georreferenciación</span>
                     <span className="h-1 w-1 rounded-full bg-brand-blue-light" />
                     <span>Obra civil</span>
                   </div>
                   <p className="mt-4 text-base leading-7 text-slate-200">
-                    Soluciones tecnicas para mediciones, documentacion y control de proyectos con imagen corporativa premium y orientada a resultados.
+                    Soluciones técnicas para mediciones, documentación y control de proyectos con imagen corporativa premium y orientada a resultados.
                   </p>
                 </div>
               </div>

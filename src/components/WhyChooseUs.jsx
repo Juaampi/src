@@ -11,9 +11,9 @@ export function WhyChooseUs() {
       <div className="grid gap-12 lg:grid-cols-[0.92fr_1.08fr]">
         <div>
           <SectionHeading
-            eyebrow="Por que elegirnos"
-            title="Tecnica, criterio de campo y una presencia profesional que transmite confianza"
-            description="La landing comunica un servicio orientado a decisiones serias de obra: datos claros, ejecucion ordenada y acompanamiento cercano."
+            eyebrow="Por qué elegirnos"
+            title="Técnica, criterio de campo y una presencia profesional que transmite confianza"
+            description="La landing comunica un servicio orientado a decisiones serias de obra: datos claros, ejecución ordenada y acompañamiento cercano."
           />
 
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
@@ -23,7 +23,7 @@ export function WhyChooseUs() {
             </div>
             <div className="glass-panel rounded-[1.6rem] p-5">
               <p className="font-display text-4xl font-semibold text-white">GPS</p>
-              <p className="mt-2 text-sm leading-6 text-slate-300">lectura territorial con enfoque tecnico</p>
+              <p className="mt-2 text-sm leading-6 text-slate-300">lectura territorial con enfoque técnico</p>
             </div>
             <div className="glass-panel rounded-[1.6rem] p-5">
               <p className="font-display text-4xl font-semibold text-white">24h</p>

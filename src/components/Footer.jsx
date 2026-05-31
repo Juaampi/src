@@ -18,7 +18,7 @@ export function Footer() {
             </div>
           </div>
           <p className="mt-5 max-w-md text-sm leading-7 text-slate-300">
-            Servicios profesionales de topografia para obras, arquitectura, agrimensura, loteos y desarrollos inmobiliarios.
+            Servicios profesionales de topografía para obras, arquitectura, agrimensura, loteos y desarrollos inmobiliarios.
           </p>
         </div>
 
@@ -31,14 +31,14 @@ export function Footer() {
             </a>
             <a href={mapLink} target="_blank" rel="noreferrer" className="flex items-start gap-3 transition hover:text-white">
               <MapPinned size={18} className="mt-1 text-brand-blue-light" />
-              Ver ubicacion en Google Maps
+              Ver ubicación en Google Maps
             </a>
           </div>
         </div>
 
         <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-1">
           <div>
-            <p className="text-sm uppercase tracking-[0.28em] text-slate-400">Links rapidos</p>
+            <p className="text-sm uppercase tracking-[0.28em] text-slate-400">Links rápidos</p>
             <div className="mt-5 grid gap-3">
               {quickLinks.map((link) => (
                 <a key={link.href} href={link.href} className="text-sm text-slate-300 transition hover:text-white">
